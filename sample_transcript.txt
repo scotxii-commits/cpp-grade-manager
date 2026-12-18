@@ -1,0 +1,116 @@
+Sample run transcript (self-made sample data)
+Command: ./grade_manager < sample_input.txt
+
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID: Student name: Grade (0-100): Student added.
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID: Student name: Grade (0-100): Student added.
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID: Student name: Grade (0-100): Student added.
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID: A student with ID 101 already exists.
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: ID: 101 | Name: Lina Haddad | Grade: 92.5 (A)
+ID: 102 | Name: Omar Khalil | Grade: 74.0 (C)
+ID: 103 | Name: Sara Nasser | Grade: 88.0 (B)
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID to search: ID: 102 | Name: Omar Khalil | Grade: 74.0 (C)
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID to update: New grade (0-100): Grade updated.
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Students: 3 | Class average: 87.33 (B)
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Student ID to delete: Student deleted.
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: ID: 101 | Name: Lina Haddad | Grade: 92.5 (A)
+ID: 102 | Name: Omar Khalil | Grade: 81.5 (B)
+
+=== Student Grade Manager ===
+1. Add student
+2. List students
+3. Search by ID
+4. Update grade
+5. Delete student
+6. Class average
+0. Exit
+Choose an option: Goodbye.
